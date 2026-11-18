@@ -10,6 +10,9 @@
     "git.autofetchPeriod": 60, // autofetch period 60 seconds
     "merge-conflict.autoNavigateNextConflict.enabled": true, // auto navigate to next merge conflict after resolving one, must be false to prevent ignoring merge ours strategy
 
+    // editor settings
+    "editor.wordWrap": "on",
+    
     // copilor settings
     "github.copilot.enable": { // disable copilot code suggestions in editor, we rather stick to autocomplete and use copilot chat for code snippets
         "*": false
