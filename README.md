@@ -8,8 +8,7 @@ Deze praktische opdracht maak je als volgt:
 3. Lees _paragraaf 5.1. Inleiding_ uit Fundament
 4. In _paragraaf 5.2. Voorbereiding_ start je met coderen.\
    Gebruiken deze startcode in de ontwikkelomgeving Codespaces.\
-   Maak geen map _eindopdracht_, maar zet je bestanden in de hoofdmap van je Codespace.\
-   Doe verder wat aangegeven staat in paragraaf 5.2. 
+   Doe wat aangegeven staat in paragraaf 5.2. 
 6. In _paragraaf 5.3_ tot en met _paragraaf 5.6_ werk je aan de basis van je website.\
    Je maakt alle opdrachten in deze paragrafen.
 8. Daarna maak je uitbreidingen aan je website die je zelf verzint.\
@@ -19,15 +18,9 @@ Deze praktische opdracht maak je als volgt:
 
 ## 1. Run code
 
-- Open een Codespace
-- Start een webserver in de terminal van de Codespace met het commando 
-    ```
-    npx -y vite
-    ```
-- Als je het commando knipt en plakt, dan verschijnt er de eerste keer links bovenin je scherm een popup waarin je toestemming moet geven.
-- Om het commando uit te voeren druk je op de [Enter]-toets.
+- Open een Codespace. De Codespace start automatisch de webserver Vite.
 - Een popup verschijnt met de vraag of je een browser wilt openen verschijnt rechtonder in je scherm. Klik op de groene knop "In Browser Openen".
-- Je ziet de inhoud van het `index.html` bestand in het geopende browserwindow. Klik op de link van de eerste opdracht om het resultaat te zien.
+- Je ziet de inhoud van het `index.html` bestand in het geopende browserwindow.
 
 ## 2. Wijzig code
 
