@@ -12,7 +12,7 @@
 
     // editor settings
     "editor.wordWrap": "on",
-    
+
     // copilor settings
     "github.copilot.enable": { // disable copilot code suggestions in editor, we rather stick to autocomplete and use copilot chat for code snippets
         "*": false
@@ -22,7 +22,7 @@
     "files.exclude": {
         "**/.*": true,
         "README_images/": true,
-        "vite.config.js/": true
+        "vite.config.mjs/": true
     },
 
 }
