@@ -2,3 +2,4 @@
 
 # vite http-server files
 .vite/
+.vite.log
